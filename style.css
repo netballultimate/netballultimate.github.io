@@ -139,7 +139,7 @@ svg{display:block}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
 /* ---------- modes ---------- */
-.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(255,255,255,.12)}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(255,255,255,.12)}
 .mode{position:relative;padding:34px 26px 38px;background:var(--navy);transition:background .2s}
 .mode:hover{background:#0b2350}
 .mode i{display:block;font-style:normal;font-family:var(--display);font-size:56px;line-height:1;color:transparent;-webkit-text-stroke:2px var(--pink)}
@@ -199,6 +199,7 @@ svg{display:block}
 /* ---------- responsive ---------- */
 @media (max-width:1000px){
   .cards,.modes{grid-template-columns:repeat(2,1fr)}
+  .mode:last-child{grid-column:1/-1}
   .pos-grid{grid-template-columns:1fr;gap:36px}
 }
 @media (max-width:760px){
