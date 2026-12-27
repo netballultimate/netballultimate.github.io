@@ -159,6 +159,9 @@ svg{display:block}
 .store:hover{transform:translateY(-3px);background:#0b2350}
 .store svg{width:32px;height:32px;color:var(--gold);flex:none}
 .store span{display:flex;flex-direction:column;font-family:var(--display);font-size:18px;letter-spacing:.08em;text-align:left;line-height:1.2}
+.store.off{opacity:.4;cursor:default;box-shadow:inset 0 0 0 2px var(--ice)}
+.store.off:hover{transform:none;background:var(--panel)}
+.store.off svg{color:var(--ice)}
 .store small{font-family:var(--body);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ice)}
 
 /* ---------- footer ---------- */
